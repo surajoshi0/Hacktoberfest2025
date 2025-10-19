@@ -24,6 +24,7 @@ def ladderLength(beginWord, endWord, wordList):
         if word == endWord:
             return steps
 
+   # Core of BFS traversal 
         for i in range(L):
             pat = word[:i] + "*" + word[i+1:]
             for nei in patterns.get(pat, []):
